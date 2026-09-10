@@ -3,7 +3,7 @@
 ## Required Software
 
 - [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest)
-- [Portal 2 apworld](https://github.com/GlassToadstool/Archipelago/releases)
+- [Portal 2 apworld](https://github.com/GlassToadstool/Portal2ArchipelagoMod)
 - [Portal 2 Archipelago Mod](https://github.com/GlassToadstool/Portal2ArchipelagoMod)
 
 ## Portal 2 Client Setup
